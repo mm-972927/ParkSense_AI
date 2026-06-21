@@ -1,0 +1,13 @@
+[theme]
+base = "dark"
+primaryColor = "#ff7a45"
+backgroundColor = "#0b0d14"
+secondaryBackgroundColor = "#161a28"
+textColor = "#eef0f7"
+font = "sans serif"
+
+[server]
+enableStaticServing = false
+
+[runner]
+enforceSerializableSessionState = false
